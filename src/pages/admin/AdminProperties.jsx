@@ -7,8 +7,7 @@ import StatusBadge from '../../components/StatusBadge';
 import BackButton from '../../components/BackButton';
 import { HiOutlinePencil, HiOutlineTrash, HiOutlinePlus, HiOutlineEye } from 'react-icons/hi';
 import toast from 'react-hot-toast';
-
-const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+import { API_BASE_URL } from '../../config';
 
 const AdminProperties = () => {
   const [properties, setProperties] = useState([]);
@@ -152,7 +151,7 @@ const AdminProperties = () => {
                       <img
                         src={
                           property.media?.[0]?.mediaUrl
-                            ? `${API_BASE}${property.media[0].mediaUrl}`
+                            ? `${API_BASE_URL}${property.media[0].mediaUrl}`
                             : 'https://via.placeholder.com/80x60?text=No+Image'
                         }
                         alt=""
