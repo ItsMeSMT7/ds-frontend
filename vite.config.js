@@ -9,15 +9,15 @@ export default defineConfig({
     port: 5173,
     proxy: {
       '/api': {
-        target: 'http://ds-backend-9lmj.onrender.com',
+        target: 'https://ds-backend-9lmj.onrender.com',
         changeOrigin: true
       },  
       '/uploads': {
-        target: 'http://ds-backend-9lmj.onrender.com',
+        target: 'https://ds-backend-9lmj.onrender.com',
         changeOrigin: true
       },
       '/socket.io': {
-        target: 'http://ds-backend-9lmj.onrender.com',
+        target: 'https://ds-backend-9lmj.onrender.com',
         ws: true
       }
     }

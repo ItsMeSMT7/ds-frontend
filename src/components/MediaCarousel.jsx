@@ -9,7 +9,7 @@ import {
   HiOutlineFilm
 } from 'react-icons/hi';
 
-const API_BASE = import.meta.env.VITE_API_URL || 'http://ds-backend-9lmj.onrender.com';
+const API_BASE = import.meta.env.VITE_API_URL || 'https://ds-backend-9lmj.onrender.com';
 
 const MediaCarousel = ({ media = [] }) => {
   const [currentIndex, setCurrentIndex] = useState(0);

@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { HiOutlineLocationMarker, HiOutlineHeart, HiHeart } from 'react-icons/hi';
 import StatusBadge from './StatusBadge';
 
-const API_BASE = import.meta.env.VITE_API_URL || 'http://ds-backend-9lmj.onrender.com';
+const API_BASE = import.meta.env.VITE_API_URL || 'https://ds-backend-9lmj.onrender.com';
 
 const PropertyCard = ({ property, index = 0, onBookmark, isBookmarked }) => {
   const mainImage = property.media?.[0]?.mediaUrl

@@ -66,7 +66,7 @@ const MediaUploader = ({ files, setFiles, previews, setPreviews, existingMedia =
     setPreviews((prev) => prev.filter((_, i) => i !== index));
   };
 
-  const API_BASE = import.meta.env.VITE_API_URL || 'http://ds-backend-9lmj.onrender.com';
+  const API_BASE = import.meta.env.VITE_API_URL || 'https://ds-backend-9lmj.onrender.com';
 
   return (
     <div>
